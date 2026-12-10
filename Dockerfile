@@ -13,7 +13,7 @@ ENV KUBECTL_VERSION=1.37.4
 ENV HELM_VERSION=4.3.3
 
 # renovate: datasource=github-releases depName=fluxcd/flux2
-ENV FLUXCD_VERSION=2.10.1
+ENV FLUXCD_VERSION=2.10.2
 
 # renovate: datasource=github-releases depName=vmware-tanzu/velero
 ENV VELERO_VERSION=1.19.0
