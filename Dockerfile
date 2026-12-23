@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/golang:1.27@sha256:af75fcea54f4c71dc79f4095bc546acd1f03f47201453e28c979b77f622c8a45 AS build
+FROM ghcr.io/dockhippie/golang:1.27@sha256:c4be4f419a59a0bd92c57f637791b22375a8bb11904b7652de72282c961a4c7b AS build
 
 # renovate: datasource=github-releases depName=kubernetes-sigs/kustomize
 ENV KUSTOMIZE_VERSION=5.8.3
